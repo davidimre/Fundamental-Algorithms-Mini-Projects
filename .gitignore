@@ -1,0 +1,16 @@
+# Ignore all Visual Studio junk in any subfolder
+**/.vs/
+**/x64/
+**/Debug/
+**/Release/
+
+# Ignore all large binary/cache files
+*.ipch
+*.exe
+*.obj
+*.pdb
+*.sdf
+*.suo
+*.log
+*.tlog
+*.lastbuildstate

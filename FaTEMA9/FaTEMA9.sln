@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FaTEMA9", "FaTEMA9\FaTEMA9.vcxproj", "{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Debug|x64.ActiveCfg = Debug|x64
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Debug|x64.Build.0 = Debug|x64
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Debug|x86.ActiveCfg = Debug|Win32
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Debug|x86.Build.0 = Debug|Win32
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Release|x64.ActiveCfg = Release|x64
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Release|x64.Build.0 = Release|x64
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Release|x86.ActiveCfg = Release|Win32
+		{DA4E47EF-167F-4184-AC62-2F74BDBA6CD1}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {92364A4D-92E6-4739-BE04-E9D3FCAD44C4}
+	EndGlobalSection
+EndGlobal
